@@ -22,7 +22,7 @@ end
 
 group :development, :test do
   gem "pry-byebug"
-  gem "sqlite3", "~> 2.11.0"
+  gem "sqlite3", "~> 2.12.0"
 end
 
 group :production do
