@@ -338,7 +338,7 @@ GEM
       actionpack (>= 6.1)
       activesupport (>= 6.1)
       sprockets (>= 3.0.0)
-    sqlite3 (2.11.0)
+    sqlite3 (2.12.0)
       mini_portile2 (~> 2.8.0)
     terser (1.2.9)
       execjs (>= 0.3.0, < 3)
@@ -378,7 +378,7 @@ DEPENDENCIES
   rollbar
   rubocop-rails_config
   sass-rails (~> 6.0)
-  sqlite3 (~> 2.11.0)
+  sqlite3 (~> 2.12.0)
   terser
 
 RUBY VERSION
